@@ -1,0 +1,398 @@
+.doupple-avt-dashboard {
+                    --avt-page: #f0f0f1;
+                    --avt-card: #fff;
+                    --avt-text: #1d2327;
+                    --avt-muted: #646970;
+                    --avt-border: #dcdcde;
+                    --avt-row-border: #f0f0f1;
+                    --avt-sidebar: #fff;
+                    --avt-hover: #f6f7f7;
+                    --avt-badge: #f0f0f1;
+                    --avt-link: #2271b1;
+                    background: var(--avt-page);
+                    border-radius: 10px;
+                    color: var(--avt-text);
+                    margin: 20px 20px 20px 0;
+                    min-height: calc(100vh - 100px);
+                    padding: 20px;
+                }
+                .doupple-avt-dashboard[data-theme="dark"] {
+                    --avt-page: #202124;
+                    --avt-card: #303134;
+                    --avt-text: #f1f3f4;
+                    --avt-muted: #bdc1c6;
+                    --avt-border: #505357;
+                    --avt-row-border: #45484c;
+                    --avt-sidebar: #292a2d;
+                    --avt-hover: #3c4043;
+                    --avt-badge: #45484c;
+                    --avt-link: #d2d5d9;
+                }
+                .doupple-avt-dashboard[data-theme="mono"] {
+                    --avt-page: #fff;
+                    --avt-card: #fff;
+                    --avt-text: #000;
+                    --avt-muted: #555;
+                    --avt-border: #888;
+                    --avt-row-border: #ddd;
+                    --avt-sidebar: #fff;
+                    --avt-hover: #eee;
+                    --avt-badge: #eee;
+                    --avt-link: #000;
+                }
+                .doupple-avt-dashboard .avt-layout {
+                    display: grid;
+                    grid-template-columns: 230px minmax(0, 1fr);
+                    gap: 24px;
+                }
+                .doupple-avt-dashboard .avt-sidebar {
+                    align-self: stretch;
+                    box-sizing: border-box;
+                    min-height: calc(100vh - 120px);
+                    background: var(--avt-sidebar);
+                    border: 1px solid var(--avt-border);
+                    border-radius: 10px;
+                    color: var(--avt-text);
+                    padding: 16px 12px;
+                }
+                .doupple-avt-dashboard .avt-brand {
+                    align-items: center;
+                    display: flex;
+                    font-size: 14px;
+                    font-weight: 700;
+                    gap: 9px;
+                    margin: 0 6px 22px;
+                }
+                .doupple-avt-dashboard .avt-brand-icon { color: var(--avt-text); height: 22px; width: 22px; }
+                .doupple-avt-dashboard .avt-nav {
+                    display: grid;
+                    gap: 4px;
+                }
+                .doupple-avt-dashboard .avt-nav-item {
+                    align-items: center;
+                    border-radius: 6px;
+                    color: var(--avt-muted);
+                    display: flex;
+                    font-size: 13px;
+                    gap: 9px;
+                    min-height: 36px;
+                    padding: 0 9px;
+                    text-decoration: none;
+                }
+                .doupple-avt-dashboard .avt-nav-item:hover { background: var(--avt-hover); color: var(--avt-text); }
+                .doupple-avt-dashboard .avt-nav-item.is-active {
+                    background: var(--avt-hover);
+                    color: var(--avt-text);
+                    font-weight: 600;
+                }
+                .doupple-avt-dashboard .avt-nav-icon { flex: 0 0 17px; height: 17px; width: 17px; }
+.doupple-avt-dashboard .avt-content { min-width: 0; }
+                .doupple-avt-dashboard .avt-content-header {
+                    align-items: center;
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 16px;
+                    margin: 0 0 18px;
+                }
+                .doupple-avt-dashboard .avt-content-header h1 { color: var(--avt-text); margin: 0; }
+                .doupple-avt-dashboard .avt-theme-switcher {
+                    background: var(--avt-card);
+                    border: 1px solid var(--avt-border);
+                    border-radius: 7px;
+                    display: inline-flex;
+                    gap: 2px;
+                    padding: 3px;
+                }
+                .doupple-avt-dashboard .avt-theme-switcher button {
+                    background: transparent;
+                    border: 0;
+                    border-radius: 5px;
+                    color: var(--avt-muted);
+                    cursor: pointer;
+                    font-size: 12px;
+                    padding: 6px 9px;
+                }
+                .doupple-avt-dashboard .avt-theme-switcher button[aria-pressed="true"] {
+                    background: var(--avt-hover);
+                    color: var(--avt-text);
+                    font-weight: 600;
+                }
+                .doupple-avt-dashboard {
+                    --avt-chart-fill: #626a73;
+                }
+                .doupple-avt-dashboard[data-theme="dark"] { --avt-chart-fill: #b7c0c9; }
+                .doupple-avt-dashboard[data-theme="mono"] { --avt-chart-fill: #555; }
+                .doupple-avt-dashboard .avt-charts {
+                    display: grid;
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 16px;
+                    margin: 0 0 18px;
+                }
+                .doupple-avt-dashboard .avt-chart-panel {
+                    background: var(--avt-card);
+                    border: 1px solid var(--avt-border);
+                    border-radius: 9px;
+                    color: var(--avt-text);
+                    padding: 18px;
+                }
+                .doupple-avt-dashboard .avt-chart-panel h2 {
+                    color: var(--avt-text);
+                    font-size: 15px;
+                    margin: 0 0 16px;
+                }
+                .doupple-avt-dashboard .avt-chart-row { margin: 0 0 14px; }
+                .doupple-avt-dashboard .avt-chart-row:last-child { margin-bottom: 0; }
+                .doupple-avt-dashboard .avt-chart-labels {
+                    align-items: baseline;
+                    color: var(--avt-text);
+                    display: flex;
+                    font-size: 12px;
+                    justify-content: space-between;
+                    margin-bottom: 6px;
+                }
+                .doupple-avt-dashboard progress.avt-chart-track {
+                    appearance: none;
+                    background: var(--avt-row-border);
+                    border: 0;
+                    border-radius: 99px;
+                    display: block;
+                    height: 9px;
+                    overflow: hidden;
+                    width: 100%;
+                }
+                .doupple-avt-dashboard progress.avt-chart-track::-webkit-progress-bar {
+                    background: var(--avt-row-border);
+                    border-radius: 99px;
+                }
+                .doupple-avt-dashboard progress.avt-chart-track::-webkit-progress-value {
+                    background: var(--avt-chart-fill);
+                    border-radius: 99px;
+                }
+                .doupple-avt-dashboard progress.avt-chart-track::-moz-progress-bar {
+                    background: var(--avt-chart-fill);
+                    border-radius: 99px;
+                }
+                .doupple-avt-dashboard .avt-chart-empty { color: var(--avt-muted); font-size: 13px; margin: 0; }                .doupple-avt-dashboard .avt-cards {
+                    display: grid;
+                    grid-template-columns: repeat(4, minmax(0, 1fr));
+                    gap: 14px;
+                    margin: 0 0 18px;
+                }
+                .doupple-avt-dashboard .avt-card,
+                .doupple-avt-dashboard .avt-panel {
+                    background: var(--avt-card);
+                    border: 1px solid var(--avt-border);
+                    border-radius: 9px;
+                    color: var(--avt-text);
+                    padding: 18px;
+                }
+                .doupple-avt-dashboard .avt-card-label {
+                    align-items: center;
+                    color: var(--avt-muted);
+                    display: flex;
+                    font-size: 12px;
+                    gap: 8px;
+                    margin: 0 0 10px;
+                }
+                .doupple-avt-dashboard .avt-card-value {
+                    color: var(--avt-text);
+                    font-size: 27px;
+                    font-weight: 700;
+                    line-height: 1.2;
+                    margin: 0;
+                }
+                .doupple-avt-dashboard .avt-card-note { color: var(--avt-muted); font-size: 11px; margin: 8px 0 0; }
+                .doupple-avt-dashboard .avt-icon { flex: 0 0 18px; height: 18px; width: 18px; }
+                .doupple-avt-dashboard[data-theme="mono"] .avt-icon-fill { fill: #777 !important; }
+                .doupple-avt-dashboard .avt-status { margin: 16px 0 20px; font-weight: 600; }
+                .doupple-avt-dashboard .avt-status-on { color: #008a20; }
+                .doupple-avt-dashboard .avt-status-off { color: var(--avt-muted); }
+                .doupple-avt-dashboard .avt-status a { color: var(--avt-link); }
+                .doupple-avt-dashboard .avt-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+                .doupple-avt-dashboard .avt-panel h2 { color: var(--avt-text); font-size: 15px; margin: 0 0 12px; }
+                .doupple-avt-dashboard .avt-panel p { color: var(--avt-muted); }
+                .doupple-avt-dashboard .avt-list { list-style: none; margin: 0; padding: 0; }
+                .doupple-avt-dashboard .avt-list li {
+                    align-items: center;
+                    border-top: 1px solid var(--avt-row-border);
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 8px;
+                    justify-content: space-between;
+                    padding: 12px 0;
+                }
+                .doupple-avt-dashboard .avt-list li:first-child { border-top: 0; }
+                .doupple-avt-dashboard .avt-page-path { color: var(--avt-text); overflow-wrap: anywhere; }
+                .doupple-avt-dashboard .avt-bot-details { align-items: center; display: flex; flex-wrap: wrap; gap: 8px; }
+                .doupple-avt-dashboard .avt-badge { background: var(--avt-badge); border-radius: 12px; color: var(--avt-muted); font-size: 11px; padding: 3px 8px; }
+                .doupple-avt-dashboard .avt-bot-counts { color: var(--avt-muted); font-size: 12px; }
+                @media (max-width: 1100px) {
+                    .doupple-avt-dashboard .avt-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+                }
+                @media (max-width: 800px) {
+                    .doupple-avt-dashboard .avt-layout { grid-template-columns: 1fr; }
+                    .doupple-avt-dashboard .avt-sidebar { order: 0; }
+                    .doupple-avt-dashboard .avt-content { order: 1; }
+                    .doupple-avt-dashboard .avt-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+                    .doupple-avt-dashboard .avt-content-header { align-items: flex-start; }
+                }
+                @media (max-width: 600px) {
+                    .doupple-avt-dashboard { margin-right: 10px; padding: 12px; }
+                    .doupple-avt-dashboard .avt-cards,
+                    .doupple-avt-dashboard .avt-panels, .doupple-avt-dashboard .avt-charts { grid-template-columns: 1fr; }
+                    .doupple-avt-dashboard .avt-content-header { flex-direction: column; }
+                    .doupple-avt-dashboard .avt-nav { grid-template-columns: 1fr; }
+                }
+
+.doupple-avt-settings {
+                    --avt-settings-page: #f0f0f1;
+                    --avt-settings-card: #fff;
+                    --avt-settings-text: #1d2327;
+                    --avt-settings-muted: #646970;
+                    --avt-settings-border: #dcdcde;
+                    --avt-settings-accent: #465ff1;
+                    color: var(--avt-settings-text);
+                }
+                .doupple-avt-settings .avt-settings-shell {
+                    background: var(--avt-settings-page);
+                    border-radius: 10px;
+                    margin-top: 16px;
+                    max-width: 1000px;
+                    padding: 28px;
+                }
+                .doupple-avt-settings .avt-settings-header {
+                    align-items: flex-start;
+                    display: flex;
+                    gap: 16px;
+                    margin-bottom: 24px;
+                }
+                .doupple-avt-settings .avt-settings-icon {
+                    align-items: center;
+                    background: #e9edff;
+                    border-radius: 10px;
+                    color: var(--avt-settings-accent);
+                    display: flex;
+                    flex: 0 0 46px;
+                    height: 46px;
+                    justify-content: center;
+                    width: 46px;
+                }
+                .doupple-avt-settings .avt-settings-icon svg { height: 24px; width: 24px; }
+                .doupple-avt-settings .avt-settings-kicker {
+                    color: var(--avt-settings-muted);
+                    font-size: 11px;
+                    font-weight: 600;
+                    letter-spacing: .06em;
+                    margin: 0 0 5px;
+                    text-transform: uppercase;
+                }
+                .doupple-avt-settings .avt-settings-header h1 {
+                    color: var(--avt-settings-text);
+                    font-size: 24px;
+                    margin: 0 0 7px;
+                }
+                .doupple-avt-settings .avt-settings-intro {
+                    color: var(--avt-settings-muted);
+                    font-size: 14px;
+                    margin: 0;
+                    max-width: 640px;
+                }
+                .doupple-avt-settings .avt-setting-card {
+                    background: var(--avt-settings-card);
+                    border: 1px solid var(--avt-settings-border);
+                    border-radius: 9px;
+                    padding: 22px;
+                }
+                .doupple-avt-settings .avt-setting-heading {
+                    align-items: flex-start;
+                    display: flex;
+                    gap: 16px;
+                    justify-content: space-between;
+                }
+                .doupple-avt-settings .avt-setting-heading h2 {
+                    color: var(--avt-settings-text);
+                    font-size: 16px;
+                    margin: 0 0 6px;
+                }
+                .doupple-avt-settings .avt-setting-heading p {
+                    color: var(--avt-settings-muted);
+                    margin: 0;
+                }
+                .doupple-avt-settings .avt-setting-state {
+                    background: #edfaef;
+                    border-radius: 20px;
+                    color: #176b2c;
+                    flex: 0 0 auto;
+                    font-size: 12px;
+                    font-weight: 600;
+                    padding: 5px 10px;
+                }
+                .doupple-avt-settings .avt-setting-state.is-off {
+                    background: #f0f0f1;
+                    color: #646970;
+                }
+                .doupple-avt-settings .avt-setting-toggle {
+                    align-items: center;
+                    border-top: 1px solid #f0f0f1;
+                    color: var(--avt-settings-text);
+                    display: flex;
+                    gap: 10px;
+                    margin-top: 20px;
+                    padding-top: 18px;
+                }
+                .doupple-avt-settings .avt-setting-toggle input {
+                    height: 18px;
+                    margin: 0;
+                    width: 18px;
+                }
+                .doupple-avt-settings .avt-setting-note {
+                    align-items: flex-start;
+                    background: #f6f7f7;
+                    border-radius: 6px;
+                    color: var(--avt-settings-muted);
+                    display: flex;
+                    font-size: 13px;
+                    gap: 8px;
+                    margin: 18px 0 0;
+                    padding: 12px 14px;
+                }
+                .doupple-avt-settings .avt-setting-note svg {
+                    color: #176b2c;
+                    flex: 0 0 17px;
+                    height: 17px;
+                    width: 17px;
+                }
+                .doupple-avt-settings .submit { margin: 18px 0 0; padding: 0; }
+                .doupple-avt-settings .submit .button-primary {
+                    background: var(--avt-settings-accent);
+                    border-color: var(--avt-settings-accent);
+                    border-radius: 5px;
+                    min-height: 40px;
+                    padding: 0 18px;
+                }
+                @media (max-width: 600px) {
+                    .doupple-avt-settings .avt-settings-shell { padding: 18px; }
+                    .doupple-avt-settings .avt-setting-card { padding: 18px; }
+                    .doupple-avt-settings .avt-setting-heading { flex-direction: column; }
+                }
+
+.doupple-avt-settings .avt-retention-card { margin-top: 16px; }
+.doupple-avt-settings .avt-retention-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 20px;
+}
+.doupple-avt-settings .avt-retention-grid label {
+    color: var(--avt-settings-text);
+    display: grid;
+    font-weight: 600;
+    gap: 8px;
+}
+.doupple-avt-settings .avt-retention-grid select {
+    max-width: 320px;
+    width: 100%;
+}
+@media (max-width: 600px) {
+    .doupple-avt-settings .avt-retention-grid { grid-template-columns: 1fr; }
+}
